@@ -35,7 +35,7 @@ export default function ExtractScreen() {
   const { sharedUrl } = useLocalSearchParams<{ sharedUrl?: string }>();
 
   const handleWebsiteSupportPress = () => {
-    Linking.openURL('mailto:shimizutechnology@gmail.com?subject=H%C3%A5fa%20Recipes%20website%20extraction%20issue');
+    Linking.openURL('mailto:support@shimizu-technology.com?subject=H%C3%A5fa%20Recipes%20website%20extraction%20issue');
   };
 
   // All hooks must be called unconditionally
@@ -610,7 +610,7 @@ export default function ExtractScreen() {
                 <Text style={[styles.hint, { color: colors.textMuted }]}>
                   If a website does not import cleanly, email{' '}
                   <Text style={[styles.hintLink, { color: colors.tint }]} onPress={handleWebsiteSupportPress}>
-                    shimizutechnology@gmail.com
+                    support@shimizu-technology.com
                   </Text>
                   {' '}so we can tune support for it.
                 </Text>
